@@ -1,0 +1,704 @@
+# Copyright (C) 2026 Syslantic
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-03T14:53:06+00:00\n"
+"Project-Id-Version: Inventory Guardian for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/inventory-guardian-for-woocommerce\n"
+"X-Domain: inventory-guardian-for-woocommerce\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: inventory-guardian-for-woocommerce.php:3
+msgid "Inventory Guardian for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: inventory-guardian-for-woocommerce.php:5
+msgid "Suppliers, purchase orders, low-stock alerts and supplier bills for WooCommerce — in plain words, with big buttons."
+msgstr ""
+
+#. Author of the plugin
+#: inventory-guardian-for-woocommerce.php:7
+msgid "Syslantic"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:39
+#: includes/admin/class-today-screen.php:26
+msgid "Today"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:40
+#: includes/product-linking/class-product-fields.php:42
+msgid "Inventory Guardian"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:49
+#: includes/admin/class-today-screen.php:45
+#: includes/low-stock/class-low-stock-screen.php:26
+msgid "Running low — order more"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:50
+msgid "Running low"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:59
+#: includes/admin/class-admin-menu.php:60
+#: includes/purchase-orders/class-orders-screen.php:59
+msgid "Orders"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:69
+#: includes/admin/class-admin-menu.php:70
+#: includes/admin/class-today-screen.php:78
+#: includes/bills/class-bills-screen.php:26
+msgid "Bills to pay"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:79
+#: includes/admin/class-admin-menu.php:80
+#: includes/suppliers/class-suppliers-screen.php:25
+msgid "Suppliers"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:89
+#: includes/admin/class-admin-menu.php:90
+#: includes/spend/class-spend-screen.php:24
+msgid "Where money went"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:99
+#: includes/admin/class-admin-menu.php:100
+#: includes/import/class-import-screen.php:102
+msgid "Bring suppliers in"
+msgstr ""
+
+#: includes/admin/class-today-screen.php:22
+#: includes/bills/class-bills-screen.php:22
+#: includes/import/class-import-screen.php:98
+#: includes/low-stock/class-low-stock-screen.php:22
+#: includes/purchase-orders/class-orders-screen.php:48
+#: includes/spend/class-spend-screen.php:20
+#: includes/suppliers/class-suppliers-screen.php:21
+msgid "You are not allowed to see this."
+msgstr ""
+
+#: includes/admin/class-today-screen.php:27
+msgid "Here is what needs you now."
+msgstr ""
+
+#: includes/admin/class-today-screen.php:47
+#: includes/low-stock/class-low-stock-screen.php:35
+msgid "Nothing is running low ✓"
+msgstr ""
+
+#: includes/admin/class-today-screen.php:48
+msgid "Every product has enough stock."
+msgstr ""
+
+#. translators: %s: number of products, formatted.
+#: includes/admin/class-today-screen.php:52
+#, php-format
+msgid "Only a little left of %s product!"
+msgid_plural "Only a little left of %s products!"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-today-screen.php:55
+msgid "See what is running low, grouped by supplier, and make an order in one tap."
+msgstr ""
+
+#: includes/admin/class-today-screen.php:57
+#: includes/purchase-orders/class-orders-screen.php:70
+msgid "See what is running low"
+msgstr ""
+
+#: includes/admin/class-today-screen.php:80
+msgid "No bills need paying soon ✓"
+msgstr ""
+
+#. translators: %s: number of bills, formatted.
+#: includes/admin/class-today-screen.php:85
+#, php-format
+msgid "%s bill is late!"
+msgid_plural "%s bills are late!"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of bills, formatted.
+#: includes/admin/class-today-screen.php:92
+#, php-format
+msgid "%s bill to pay in the next 7 days"
+msgid_plural "%s bills to pay in the next 7 days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-today-screen.php:97
+#: includes/spend/class-spend-screen.php:35
+msgid "See bills to pay"
+msgstr ""
+
+#: includes/admin/class-today-screen.php:110
+msgid "Money you still have to pay"
+msgstr ""
+
+#: includes/admin/class-today-screen.php:112
+msgid "You owe nothing ✓"
+msgstr ""
+
+#: includes/admin/class-today-screen.php:113
+msgid "Every bill is paid."
+msgstr ""
+
+#: includes/admin/class-today-screen.php:116
+msgid "This is all your unpaid bills added together."
+msgstr ""
+
+#: includes/admin/class-today-screen.php:118
+msgid "See where money went"
+msgstr ""
+
+#: includes/admin/class-view.php:52
+msgid "Your order is made ✓ It is in Orders, as \"Not sent yet\"."
+msgstr ""
+
+#: includes/admin/class-view.php:53
+msgid "Order marked as sent ✓"
+msgstr ""
+
+#: includes/admin/class-view.php:54
+msgid "Order marked as arrived ✓ The stock is back in your shop."
+msgstr ""
+
+#: includes/admin/class-view.php:55
+msgid "Supplier added ✓"
+msgstr ""
+
+#: includes/admin/class-view.php:56
+msgid "Supplier saved ✓"
+msgstr ""
+
+#: includes/admin/class-view.php:57
+msgid "Supplier removed ✓ Old orders and bills still show their name."
+msgstr ""
+
+#: includes/admin/class-view.php:58
+msgid "Bill added ✓"
+msgstr ""
+
+#: includes/admin/class-view.php:59
+msgid "Bill saved ✓"
+msgstr ""
+
+#: includes/admin/class-view.php:60
+msgid "Bill marked as paid ✓"
+msgstr ""
+
+#: includes/admin/class-view.php:61
+msgid "Bill is back to \"Not paid yet\"."
+msgstr ""
+
+#: includes/admin/class-view.php:62
+msgid "Bill removed ✓"
+msgstr ""
+
+#: includes/admin/class-view.php:65
+#: includes/admin/class-view.php:66
+msgid "Pick a supplier first."
+msgstr ""
+
+#: includes/admin/class-view.php:67
+msgid "There was nothing to order. Set a number bigger than 0 next to at least one product."
+msgstr ""
+
+#: includes/admin/class-view.php:68
+msgid "Sorry, the order could not be made. Please try again."
+msgstr ""
+
+#: includes/admin/class-view.php:69
+msgid "We could not find that order, or it is already finished."
+msgstr ""
+
+#: includes/admin/class-view.php:70
+msgid "A supplier needs a name. Please type the name and try again."
+msgstr ""
+
+#: includes/admin/class-view.php:71
+msgid "Give the bill a short name, like \"Invoice 12\", and try again."
+msgstr ""
+
+#: includes/admin/class-view.php:72
+msgid "Type how much the bill is for — a number bigger than 0."
+msgstr ""
+
+#: includes/admin/class-view.php:73
+msgid "That pay-by date does not look right. Please pick the date again."
+msgstr ""
+
+#: includes/admin/class-view.php:74
+msgid "We could not find that bill, or it is already paid."
+msgstr ""
+
+#: includes/admin/class-view.php:75
+msgid "That file could not be used. Please pick a .csv file and try again."
+msgstr ""
+
+#: includes/bills/class-bill-actions.php:37
+#: includes/import/class-import-screen.php:37
+#: includes/purchase-orders/class-order-actions.php:40
+#: includes/suppliers/class-supplier-actions.php:34
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/bills/class-bills-screen.php:27
+msgid "Every bill from your suppliers, with its pay-by date."
+msgstr ""
+
+#: includes/bills/class-bills-screen.php:35
+msgid "No bills yet"
+msgstr ""
+
+#: includes/bills/class-bills-screen.php:36
+msgid "When a supplier sends you a bill, add it below and we will watch its pay-by date for you."
+msgstr ""
+
+#. translators: %s: supplier name.
+#: includes/bills/class-bills-screen.php:81
+#, php-format
+msgid "From: %s"
+msgstr ""
+
+#: includes/bills/class-bills-screen.php:91
+msgid "I paid this ✓"
+msgstr ""
+
+#: includes/bills/class-bills-screen.php:93
+#: includes/suppliers/class-suppliers-screen.php:83
+msgid "Change"
+msgstr ""
+
+#: includes/bills/class-bills-screen.php:94
+#: includes/suppliers/class-suppliers-screen.php:88
+msgid "Remove"
+msgstr ""
+
+#: includes/bills/class-bills-screen.php:98
+msgid "Not paid after all"
+msgstr ""
+
+#: includes/bills/class-bills-screen.php:115
+#: includes/helpers/class-dates.php:78
+#: includes/spend/class-spend-screen.php:44
+msgid "Paid ✓"
+msgstr ""
+
+#: includes/bills/class-bills-screen.php:118
+msgid "Not paid yet — late!"
+msgstr ""
+
+#: includes/bills/class-bills-screen.php:120
+msgid "Not paid yet"
+msgstr ""
+
+#: includes/bills/class-bills-screen.php:153
+msgid "Change this bill"
+msgstr ""
+
+#: includes/bills/class-bills-screen.php:154
+msgid "Add a bill"
+msgstr ""
+
+#: includes/bills/class-bills-screen.php:158
+msgid "Add a supplier first — a bill always belongs to a supplier."
+msgstr ""
+
+#: includes/bills/class-bills-screen.php:160
+#: includes/suppliers/class-suppliers-screen.php:104
+msgid "Add a supplier"
+msgstr ""
+
+#: includes/bills/class-bills-screen.php:170
+msgid "Which supplier sent it?"
+msgstr ""
+
+#: includes/bills/class-bills-screen.php:179
+msgid "What is this bill called?"
+msgstr ""
+
+#: includes/bills/class-bills-screen.php:181
+msgid "Invoice 12"
+msgstr ""
+
+#: includes/bills/class-bills-screen.php:183
+msgid "How much is it for?"
+msgstr ""
+
+#: includes/bills/class-bills-screen.php:187
+msgid "Pay by which date?"
+msgstr ""
+
+#: includes/bills/class-bills-screen.php:191
+msgid "Save this bill ✓"
+msgstr ""
+
+#: includes/bills/class-bills-screen.php:191
+msgid "Add this bill ✓"
+msgstr ""
+
+#: includes/class-notices.php:33
+msgid "Inventory Guardian for WooCommerce needs WooCommerce to be installed and switched on. Once WooCommerce is on, you will find Inventory Guardian under the WooCommerce menu."
+msgstr ""
+
+#: includes/helpers/class-dates.php:81
+msgid "No pay-by date set"
+msgstr ""
+
+#. translators: %d: number of days.
+#: includes/helpers/class-dates.php:88
+#, php-format
+msgid "%d day late!"
+msgid_plural "%d days late!"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/helpers/class-dates.php:93
+msgid "Pay by today!"
+msgstr ""
+
+#. translators: %s: a date, e.g. 12 Dec 2026.
+#: includes/helpers/class-dates.php:96
+#, php-format
+msgid "Pay by %s"
+msgstr ""
+
+#: includes/import/class-import-screen.php:103
+msgid "Have your suppliers in a file? Bring the list in, in one go."
+msgstr ""
+
+#: includes/import/class-import-screen.php:109
+msgid "The file we need"
+msgstr ""
+
+#: includes/import/class-import-screen.php:110
+msgid "A .csv file with four columns, in this order: name, email, phone, notes. The first row can be those column names — we skip it. Suppliers already here are skipped, never added twice."
+msgstr ""
+
+#: includes/import/class-import-screen.php:114
+msgid "Pick the .csv file"
+msgstr ""
+
+#: includes/import/class-import-screen.php:116
+msgid "Bring them in ✓"
+msgstr ""
+
+#: includes/import/class-import-screen.php:135
+msgid "What happened"
+msgstr ""
+
+#. translators: %s: number added, formatted.
+#: includes/import/class-import-screen.php:139
+#, php-format
+msgid "%s suppliers added ✓"
+msgstr ""
+
+#. translators: %s: number skipped, formatted.
+#: includes/import/class-import-screen.php:147
+#, php-format
+msgid "%s row skipped:"
+msgid_plural "%s rows skipped:"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/import/class-import-screen.php:158
+msgid "See your suppliers"
+msgstr ""
+
+#: includes/import/class-supplier-importer.php:40
+msgid "We could not open that file."
+msgstr ""
+
+#. translators: %d: row number in the file.
+#: includes/import/class-supplier-importer.php:65
+#, php-format
+msgid "Row %d has no supplier name, so we skipped it."
+msgstr ""
+
+#. translators: %s: supplier name.
+#: includes/import/class-supplier-importer.php:74
+#, php-format
+msgid "%s is already in your suppliers, so we skipped it."
+msgstr ""
+
+#. translators: %s: supplier name.
+#: includes/import/class-supplier-importer.php:94
+#, php-format
+msgid "We could not add %s. Please try adding it by hand."
+msgstr ""
+
+#: includes/low-stock/class-low-stock-screen.php:27
+msgid "These products are running low. We worked out how many to order — change a number if you like, then tap the big button."
+msgstr ""
+
+#: includes/low-stock/class-low-stock-screen.php:36
+msgid "Every product that tracks stock has enough. Products only appear here when they reach the low-stock line you set in WooCommerce."
+msgstr ""
+
+#. translators: %s: supplier name.
+#: includes/low-stock/class-low-stock-screen.php:63
+#: includes/purchase-orders/class-orders-screen.php:132
+#, php-format
+msgid "Buy from: %s"
+msgstr ""
+
+#: includes/low-stock/class-low-stock-screen.php:73
+#: includes/purchase-orders/class-orders-screen.php:147
+msgid "Product"
+msgstr ""
+
+#: includes/low-stock/class-low-stock-screen.php:74
+msgid "Left"
+msgstr ""
+
+#: includes/low-stock/class-low-stock-screen.php:75
+msgid "Order this many"
+msgstr ""
+
+#. translators: %s: number left in stock, formatted.
+#: includes/low-stock/class-low-stock-screen.php:83
+#: includes/low-stock/class-low-stock-screen.php:121
+#, php-format
+msgid "Only %s left!"
+msgstr ""
+
+#: includes/low-stock/class-low-stock-screen.php:90
+msgid "How many to order"
+msgstr ""
+
+#: includes/low-stock/class-low-stock-screen.php:97
+msgid "Make this order ✓"
+msgstr ""
+
+#: includes/low-stock/class-low-stock-screen.php:98
+msgid "Making an order does not send anything. You can see it, print it, and tell your supplier yourself — then mark it \"Sent\" in Orders."
+msgstr ""
+
+#: includes/low-stock/class-low-stock-screen.php:111
+msgid "These have no supplier yet"
+msgstr ""
+
+#: includes/low-stock/class-low-stock-screen.php:112
+msgid "Tell us who you buy each one from, and it will move into that supplier's list above. Open the product, and set \"Buy this from\" in the Inventory tab."
+msgstr ""
+
+#: includes/product-linking/class-product-fields.php:36
+msgid "No supplier yet"
+msgstr ""
+
+#: includes/product-linking/class-product-fields.php:47
+msgid "Buy this from"
+msgstr ""
+
+#: includes/product-linking/class-product-fields.php:50
+msgid "The supplier you order this product from."
+msgstr ""
+
+#: includes/product-linking/class-product-fields.php:57
+msgid "Order back up to"
+msgstr ""
+
+#: includes/product-linking/class-product-fields.php:64
+msgid "When this runs low, we work out how many to order to get back to this many. Leave empty and we use three times the low-stock line."
+msgstr ""
+
+#: includes/product-linking/class-product-fields.php:71
+msgid "You pay your supplier for one"
+msgstr ""
+
+#: includes/product-linking/class-product-fields.php:74
+msgid "Your cost for one of these. Used only to show order totals."
+msgstr ""
+
+#: includes/purchase-orders/class-orders-screen.php:27
+msgid "Sent — on its way"
+msgstr ""
+
+#: includes/purchase-orders/class-orders-screen.php:32
+msgid "Arrived ✓"
+msgstr ""
+
+#: includes/purchase-orders/class-orders-screen.php:37
+msgid "Not sent yet"
+msgstr ""
+
+#: includes/purchase-orders/class-orders-screen.php:60
+msgid "Every order you made to a supplier, and where each one is."
+msgstr ""
+
+#: includes/purchase-orders/class-orders-screen.php:68
+msgid "No orders yet"
+msgstr ""
+
+#: includes/purchase-orders/class-orders-screen.php:69
+msgid "When something runs low, make your first order from the Running low screen."
+msgstr ""
+
+#: includes/purchase-orders/class-orders-screen.php:78
+msgid "Order"
+msgstr ""
+
+#: includes/purchase-orders/class-orders-screen.php:79
+#: includes/spend/class-spend-screen.php:43
+msgid "Supplier"
+msgstr ""
+
+#: includes/purchase-orders/class-orders-screen.php:80
+msgid "Made on"
+msgstr ""
+
+#: includes/purchase-orders/class-orders-screen.php:81
+msgid "Where it is"
+msgstr ""
+
+#: includes/purchase-orders/class-orders-screen.php:82
+#: includes/purchase-orders/class-orders-screen.php:93
+msgid "Open"
+msgstr ""
+
+#. translators: %s: order number.
+#: includes/purchase-orders/class-orders-screen.php:112
+#, php-format
+msgid "Order #%s"
+msgstr ""
+
+#: includes/purchase-orders/class-orders-screen.php:118
+msgid "We could not find that order"
+msgstr ""
+
+#: includes/purchase-orders/class-orders-screen.php:119
+msgid "It may have been removed."
+msgstr ""
+
+#: includes/purchase-orders/class-orders-screen.php:120
+msgid "Back to Orders"
+msgstr ""
+
+#. translators: %s: date.
+#: includes/purchase-orders/class-orders-screen.php:139
+#, php-format
+msgid "Made on %s"
+msgstr ""
+
+#: includes/purchase-orders/class-orders-screen.php:148
+msgid "How many"
+msgstr ""
+
+#: includes/purchase-orders/class-orders-screen.php:150
+msgid "Arrived"
+msgstr ""
+
+#: includes/purchase-orders/class-orders-screen.php:166
+msgid "Order total:"
+msgstr ""
+
+#: includes/purchase-orders/class-orders-screen.php:172
+msgid "← Back to all orders"
+msgstr ""
+
+#: includes/purchase-orders/class-orders-screen.php:184
+msgid "Tell your supplier about this order yourself (phone, email or message), then tap:"
+msgstr ""
+
+#: includes/purchase-orders/class-orders-screen.php:185
+msgid "I told my supplier — mark as sent"
+msgstr ""
+
+#: includes/purchase-orders/class-orders-screen.php:187
+msgid "When the boxes arrive at your shop, tap this and the stock goes back into your shop by itself:"
+msgstr ""
+
+#: includes/purchase-orders/class-orders-screen.php:188
+msgid "It arrived ✓ — put the stock in"
+msgstr ""
+
+#: includes/purchase-orders/class-orders-screen.php:190
+msgid "This order is finished. Its stock is in your shop."
+msgstr ""
+
+#: includes/spend/class-spend-screen.php:25
+msgid "What your bills say you spent with each supplier."
+msgstr ""
+
+#: includes/spend/class-spend-screen.php:33
+msgid "Nothing spent yet"
+msgstr ""
+
+#: includes/spend/class-spend-screen.php:34
+msgid "When you add bills and pay them, this screen adds them up for each supplier."
+msgstr ""
+
+#: includes/spend/class-spend-screen.php:45
+msgid "Still to pay"
+msgstr ""
+
+#: includes/spend/class-spend-screen.php:46
+msgid "All bills"
+msgstr ""
+
+#: includes/spend/class-spend-screen.php:60
+msgid "All suppliers"
+msgstr ""
+
+#: includes/suppliers/class-suppliers-screen.php:26
+msgid "The shops and people you buy your stock from."
+msgstr ""
+
+#: includes/suppliers/class-suppliers-screen.php:34
+msgid "No suppliers yet"
+msgstr ""
+
+#: includes/suppliers/class-suppliers-screen.php:35
+msgid "Add your first supplier below. Then, on each product, set \"Buy this from\" so we know who to order from."
+msgstr ""
+
+#: includes/suppliers/class-suppliers-screen.php:73
+msgid "Email:"
+msgstr ""
+
+#: includes/suppliers/class-suppliers-screen.php:76
+msgid "Phone:"
+msgstr ""
+
+#: includes/suppliers/class-suppliers-screen.php:103
+msgid "Change this supplier"
+msgstr ""
+
+#: includes/suppliers/class-suppliers-screen.php:112
+msgid "Supplier name"
+msgstr ""
+
+#: includes/suppliers/class-suppliers-screen.php:115
+msgid "Email (if you have it)"
+msgstr ""
+
+#: includes/suppliers/class-suppliers-screen.php:118
+msgid "Phone (if you have it)"
+msgstr ""
+
+#: includes/suppliers/class-suppliers-screen.php:121
+msgid "Anything to remember about them?"
+msgstr ""
+
+#: includes/suppliers/class-suppliers-screen.php:125
+msgid "Save this supplier ✓"
+msgstr ""
+
+#: includes/suppliers/class-suppliers-screen.php:125
+msgid "Add this supplier ✓"
+msgstr ""
